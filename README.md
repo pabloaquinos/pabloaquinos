@@ -1,16 +1,16 @@
-## Hi there 👋
+# Oi, eu sou o Pablo 👋
 
-<!--
-**pabloaquinos/pabloaquinos** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Analista comercial no Grupo 3 Corações e estudante de Engenharia de Software.
+Trabalho com dados e estou construindo agentes de IA que respondem perguntas de negócio em português.
 
-Here are some ideas to get you started:
+### 🚀 Construindo agora
+Um agente que consulta dados de vendas no PostgreSQL usando AWS Bedrock e Strands Agents.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ No dia a dia
+SQL · Snowflake · Qlik Sense · Power BI · Excel
+
+### 📚 Estudando e praticando
+Python · AWS (Bedrock, Lambda, S3, EC2, IAM) · Strands Agents
+
+### 📌 Projeto
+[ai-agent-sql](https://github.com/pabloaquinos/ai-agent-sql)
