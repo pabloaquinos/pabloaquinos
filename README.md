@@ -1,11 +1,24 @@
-# Oi, eu sou o Pablo 👋
+# Pablo Aquino
 
-Crio agentes de IA que transformam perguntas em português em respostas direto dos dados.
+Crio agentes de IA que transformam perguntas em respostas direto dos dados, com Python e AWS.
 
-**Construindo agora:** um agente que consulta dados de vendas, com Python, AWS Bedrock, Strands Agents e PostgreSQL.
+Sou analista no Grupo 3 Corações, estudo Engenharia de Software e uso IA generativa pra deixar os dados acessíveis pra quem não escreve SQL.
 
-**No radar:** IA generativa, agentes e novas formas de usar dados no dia a dia das empresas.
+### Projeto em destaque
 
-Analista no Grupo 3 Corações e estudante de Engenharia de Software.
+**[ai-agent-sql](https://github.com/pabloaquinos/ai-agent-sql)** · em desenvolvimento
 
-➡️ [ai-agent-sql](https://github.com/pabloaquinos/ai-agent-sql)
+Um agente que responde perguntas sobre faturamento consultando um banco PostgreSQL.
+
+- **Números confiáveis:** o modelo escolhe a consulta, mas quem calcula é o banco. As datas são resolvidas em Python.
+- **Memória:** lembra o contexto da conversa com o Bedrock AgentCore Memory.
+- **API:** feita em FastAPI, com login por token (Amazon Cognito).
+
+### Tecnologias
+
+**IA:** AWS Bedrock, Strands Agents, AgentCore  
+**Back-end e dados:** Python, FastAPI, PostgreSQL, SQL, Snowflake
+
+### Agora
+
+Evoluindo o ai-agent-sql e me aprofundando em AWS e agentes de IA.
